@@ -1,0 +1,6 @@
+<!-- @dsCard group="Type" height=300 subtitle="Left: page title (straight). Right: post headline (tilted)." -->
+<div id="root" style="padding: 28px; background: var(--surface-0); font-family: var(--font-one)"></div>
+<script>
+var h = React.createElement, A = window.AlamMoBa;
+ReactDOM.createRoot(document.getElementById('root')).render(h('div', {style:{display:'flex', gap:'64px', alignItems:'flex-start'}}, h(A.Headline, {size:64, lines:['Ikaw ang', {text:'sandalan.', em:true}]}), h(A.Headline, {size:56, tilt:true, lines:['Ate, Kuya,', {text:'alam niyo', em:true, scale:1.25}, {text:'ba?', em:true, scale:1.25}]})));
+</script>
